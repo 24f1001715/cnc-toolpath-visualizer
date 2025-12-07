@@ -1,0 +1,118 @@
+# =========================================================
+# PYTHON
+# =========================================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# Bytecode cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Build/packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# =========================================================
+# PYQT / UI / GENERATED FILES
+# =========================================================
+# Qt UI compiled files
+*.qrc
+*.pyc
+*.qmlc
+*.cache
+
+# Designer autosave backups
+*.ui.autosave
+*.autosave
+
+# Temporary PyQt files
+*.qt.py
+*.qss~
+
+
+# =========================================================
+# LOGS / RUNTIME DATA
+# =========================================================
+*.log
+*.temp
+*.tmp
+*.bak
+
+# Simulator temporary outputs
+runtime/
+debug/
+temp/
+cache/
+
+
+# =========================================================
+# OS-SPECIFIC
+# =========================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.*~
+.nfs*
+
+# =========================================================
+# IDE / EDITOR SPECIFIC
+# =========================================================
+# VS Code
+.vscode/
+.history/
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# Other editors
+*.sublime-project
+*.sublime-workspace
+
+# =========================================================
+# PROJECT-SPECIFIC
+# =========================================================
+# Icon / assets cache
+assets/icons/*.png~
+assets/icons/.cache/
+
+# Generated stats or debug exports
+output/
+exports/
+
+# =========================================================
+# ENVIRONMENT VARIABLES / CREDENTIALS
+# =========================================================
+.env
+*.env
+.env.*
+
+# =========================================================
+# FINAL SAFETY
+# =========================================================
+# Don’t ignore your source folders
+!/core/
+!/ui/
+!/main.py
